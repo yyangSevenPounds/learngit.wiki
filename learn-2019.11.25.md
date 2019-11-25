@@ -27,4 +27,4 @@ Welcome to the learngit wiki!
 
 #### 4.跳表
 >- 链表结构的基础上添加单/多级索引结构:加快检索的过程并方便新增/删除操作
-![跳表结构](./img/7509658-b3caa2bc1e9db136.webp)
+![跳表结构](https://upload-images.jianshu.io/upload_images/7509658-b3caa2bc1e9db136.png?imageMogr2/auto-orient/strip|imageView2/2/w/1061/format/webp)
